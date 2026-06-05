@@ -51,4 +51,4 @@ IF('UPI Transactions'[CustomerAge]<=35,"A2","A3"))
 ![Column Balance](https://github.com/namratac05/upi-transactions-analysis/blob/main/Page%201%20-%20column%20chart%20balance.png?raw=true)
 
 ### Matrix View
-![Matrix](page2_matrix.png)
+![Matrix](https://github.com/namratac05/upi-transactions-analysis/blob/main/Page%202%20-%20Matrix.png?raw=true)
