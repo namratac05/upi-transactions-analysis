@@ -1,2 +1,52 @@
-# upi-transactions-analysis
-UPI Transactions Analysis using Power BI
+# UPI Transactions Analysis - Power BI
+
+## 📊 Tools Used
+- Power BI Desktop — data modeling & visualization
+- DAX — calculated columns
+
+## 📁 Dataset
+UPI Transactions 2024 with columns:
+City, Currency, Amount, Remaining Balance,
+BankNameSent, BankNameReceived, Gender,
+CustomerAge, MerchantName, PaymentMode,
+Purpose, TransactionType, DeviceType
+
+## 🔧 DAX Calculated Column
+**Age Group:**
+```dax
+Age Group = 
+IF('UPI Transactions'[CustomerAge]<=25,"A1",
+IF('UPI Transactions'[CustomerAge]<=35,"A2","A3"))
+```
+- A1 = 25 and under
+- A2 = 26 to 35
+- A3 = 36 and above
+
+## 📊 Dashboard Pages
+
+**Page 1 — Transactions By Month**
+- Monthly transaction amounts for Year 2024
+- Toggle between Line/Column chart for Amounts & Balance
+- 10 interactive slicers (Gender, City, Bank, Age Group etc.)
+
+**Page 2 — Matrix Analysis**
+- City vs Month breakdown
+- Amount and Remaining Balance by Currency
+- Conditional formatting on high values
+
+## 📸 Dashboard Screenshots
+
+### Line Chart - Amounts
+![Line Amounts](page1_line_amounts.png)
+
+### Column Chart - Amounts
+![Column Amounts](page1_column_amounts.png)
+
+### Line Chart - Balance
+![Line Balance](page1_line_balance.png)
+
+### Column Chart - Balance
+![Column Balance](page1_column_balance.png)
+
+### Matrix View
+![Matrix](page2_matrix.png)
