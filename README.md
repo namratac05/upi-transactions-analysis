@@ -37,16 +37,18 @@ IF('UPI Transactions'[CustomerAge]<=35,"A2","A3"))
 ## 📸 Dashboard Screenshots
 
 ### Line Chart - Amounts
-![Line Amounts](https://github.com/namratac05/upi-transactions-analysis/blob/main/Page%201%20-%20column%20chart%20amounts.png?raw=true)
+![Line Amounts](https://github.com/namratac05/upi-transactions-analysis/blob/main/Page%201%20-line%20chart%20amounts.png?raw=true
+)
 
 ### Column Chart - Amounts
-![Column Amounts](page1_column_amounts.png)
+![Column Amounts](https://github.com/namratac05/upi-transactions-analysis/blob/main/Page%201%20-%20column%20chart%20amounts.png?raw=true)
 
 ### Line Chart - Balance
-![Line Balance](page1_line_balance.png)
+![Line Balance](https://github.com/namratac05/upi-transactions-analysis/blob/main/Page%201%20-%20line%20chart%20balance.png?raw=true
+)
 
 ### Column Chart - Balance
-![Column Balance](page1_column_balance.png)
+![Column Balance](https://github.com/namratac05/upi-transactions-analysis/blob/main/Page%201%20-%20column%20chart%20balance.png?raw=true)
 
 ### Matrix View
 ![Matrix](page2_matrix.png)
