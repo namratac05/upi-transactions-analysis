@@ -37,7 +37,7 @@ IF('UPI Transactions'[CustomerAge]<=35,"A2","A3"))
 ## 📸 Dashboard Screenshots
 
 ### Line Chart - Amounts
-![Line Amounts](page1_line_amounts.png)
+![Line Amounts](https://github.com/namratac05/upi-transactions-analysis/blob/main/Page%201%20-%20column%20chart%20amounts.png?raw=true)
 
 ### Column Chart - Amounts
 ![Column Amounts](page1_column_amounts.png)
